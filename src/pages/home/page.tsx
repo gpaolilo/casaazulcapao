@@ -34,7 +34,7 @@ export default function HomePage() {
           '@id': `${siteUrl}/#lodging`,
           name: 'Casa Azul Capão',
           description:
-            'Casa completa no Vale do Capão, Chapada Diamantina. Hospedagem com 3 quartos, 4 camas, 2 banheiros para até 7 hóspedes. Wi-Fi rápido, vistas deslumbrantes e anfitriões Superhost.',
+            'Refúgio na natureza da Chapada Diamantina, a 10 minutos da Vila do Capão. Equilíbrio perfeito entre descanso e trabalho remoto, com internet de fibra óptica de 200 Mbps, 4 camas e 2 sofás-cama.',
           image: [SITE_LINKS.heroImage, SITE_LINKS.interiorImage],
           address: {
             '@type': 'PostalAddress',
@@ -60,8 +60,8 @@ export default function HomePage() {
           amenityFeature: [
             {
               '@type': 'LocationFeatureSpecification',
-              name: 'Wi-Fi',
-              value: '263 Mbps',
+              name: 'Wi-Fi Fibra Óptica',
+              value: '200 Mbps',
             },
             {
               '@type': 'LocationFeatureSpecification',
@@ -89,7 +89,6 @@ export default function HomePage() {
               value: true,
             },
           ],
-          numberOfRooms: 3,
           petsAllowed: false,
           smokingAllowed: false,
         },
@@ -127,15 +126,15 @@ export default function HomePage() {
               name: 'A Casa Azul tem Wi-Fi?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Sim! Temos Wi-Fi rápido de 263 Mbps, ideal para trabalho remoto e streaming. Nome da rede: CasaAzulCapao (sem senha).',
+                text: 'Sim! Temos internet de fibra óptica de 200 Mbps, estável e ideal para trabalho remoto e streaming. Nome da rede: CasaAzulCapao (sem senha).',
               },
             },
             {
               '@type': 'Question',
-              name: 'Quantas pessoas a casa acomoda?',
+              name: 'Qual a configuração de camas da Casa Azul?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'A Casa Azul acomoda até 7 hóspedes, com 3 quartos, 4 camas e 2 banheiros.',
+                text: 'A Casa Azul conta com 4 camas e 2 sofás-cama, além de cozinha equipada e quartos aconchegantes.',
               },
             },
             {

@@ -96,7 +96,7 @@ export default function EssentialInfoSection({
                 </h3>
                 <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-cerrado-dark bg-cerrado-light px-3 py-1 rounded-full">
                   <i className="ri-speed-line"></i>
-                  263 Mbps • Ideal para trabalho remoto e streaming
+                  Fibra óptica 200 Mbps • Ideal para trabalho remoto e streaming
                 </span>
               </div>
 

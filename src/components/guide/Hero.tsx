@@ -42,26 +42,17 @@ export default function Hero({ onNavigate }: HeroProps) {
         </h1>
 
         <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-8 sm:mb-10 font-light text-white/90 max-w-2xl mx-auto leading-relaxed">
-          Tudo o que você precisa para uma estadia tranquila e inesquecível em Caeté-Açu
+          Natureza, silêncio e internet de fibra óptica para o equilíbrio perfeito entre descanso e trabalho remoto
         </p>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+        <div className="flex items-center justify-center">
           <button
             type="button"
             onClick={() => onNavigate('informacoes')}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-casa hover:bg-casa-dark text-white px-8 sm:px-10 py-3.5 sm:py-4 rounded-full text-base sm:text-lg font-semibold transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5 whitespace-nowrap cursor-pointer"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-casa hover:bg-casa-dark text-white px-9 sm:px-11 py-3.5 sm:py-4 rounded-full text-base sm:text-lg font-semibold transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-0.5 whitespace-nowrap cursor-pointer"
           >
             <i className="ri-navigation-line text-lg sm:text-xl"></i>
             <span>Como Chegar</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => onNavigate('boas-vindas')}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/30 text-white px-7 py-3.5 sm:py-4 rounded-full text-base font-medium transition-all duration-300 whitespace-nowrap cursor-pointer"
-          >
-            <span>Explorar o Guia</span>
-            <i className="ri-arrow-down-line text-lg"></i>
           </button>
         </div>
       </div>

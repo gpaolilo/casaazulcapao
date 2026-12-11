@@ -155,7 +155,7 @@ const IMPORTANT_TIPS = [
     icon: 'ri-first-aid-kit-line',
     title: 'Farmácia',
     description:
-      'A farmácia mais próxima fica na Vila do Capão, a 15 minutos de carro.',
+      'A farmácia mais próxima fica na Vila do Capão, a 10 minutos de carro.',
   },
 ];
 
@@ -198,14 +198,14 @@ export default function LocalTipsSection() {
                     Vila do Capão
                   </h3>
                   <span className="bg-white/20 px-3.5 py-1 rounded-full text-xs sm:text-sm font-medium">
-                    15 min de carro
+                    10 min de carro
                   </span>
                 </div>
                 <p className="text-white/90 leading-relaxed text-sm sm:text-base md:text-lg mb-4">
                   A Vila do Capão é o centro principal da região, onde você
                   encontra mercados, farmácias e ótimas opções de restaurantes.
                   Também oferece atividades culturais como feiras, rodas de
-                  capoeira e shows no coreto — a cerca de 15 minutos de carro da
+                  capoeira e shows no coreto — a cerca de 10 minutos de carro da
                   Casa Azul.
                 </p>
                 <div className="inline-flex items-center gap-2 text-white/80 text-xs sm:text-sm">
